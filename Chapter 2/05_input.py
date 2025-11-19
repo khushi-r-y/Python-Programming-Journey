@@ -1,0 +1,5 @@
+a=input("Enter a value: ")
+b=input("Enter another value: ")
+print("The values of a =",a)
+print("The values of b =",b)
+print("Sum of a and b =",a+b)
